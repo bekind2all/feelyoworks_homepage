@@ -1,7 +1,19 @@
 {
   "source": "https://feelyoworks.wordpress.com/feed/",
-  "updated": "2026-11-17T01:29:24+00:00",
+  "updated": "2026-12-01T14:01:14+00:00",
   "items": [
+    {
+      "title": "더 빨리보다 더 안전하게, OpenAI와 앤트로픽이 개발 속도를 늦춘 이유",
+      "link": "https://feelyoworks.wordpress.com/2026/12/01/today-ai-news-2026-11-30/",
+      "date": "2026-12-01",
+      "categories": [
+        "최신AI소식",
+        "AI 안전",
+        "AI뉴스"
+      ],
+      "summary": "TODAY AI 오늘AI News · 2026.12.01 발행 · 2026.11.30 전후 공개된 OpenAI·앤트로픽 글 기준 요즘 AI 소식을 따라가다 보면 현기증이 날 때가 있습니다. 새 모델, 새 기능, 새 기록이 거의 매주 나오니까요. 그런데 이번에는 반대 방향의 소식이 나왔습니다. OpenAI와 앤트로픽이 비슷한 시기에 “AI가 얼마나 빨리, 얼마나 똑똑해질지 사람이 정해야 한다”…",
+      "image": "https://feelyoworks.wordpress.com/wp-content/uploads/2026/12/2026-12-01_ai_v1.png"
+    },
     {
       "title": "AI 시대에 뭘 배워야 할까, 도구가 바뀌어도 남는 세 가지 힘",
       "link": "https://feelyoworks.wordpress.com/2026/11/17/ai-story-34-three-lasting-skills/",
@@ -109,18 +121,6 @@
       ],
       "summary": "AI 이야기 · 26편 클로드 스킬 이야기는 이 불편에서 시작합니다. 새 대화창을 열 때마다 같은 설명을 처음부터 다시 해 본 적이 있을 겁니다. “우리 보고서는 이런 양식이고, 숫자는 이렇게 쓰고…” 어제 가르쳐 준 것을 오늘은 모르는 신입사원 같습니다. 왜 AI는 매번 처음부터 물어야 했을까요. 이 글을 읽으면 클로드 스킬이 이 불편을 어떻게 덜어 주었는지, 그 방법이 왜 한 회사의 기능…",
       "image": "https://feelyoworks.wordpress.com/wp-content/uploads/2026/11/01-ai-story-claude-skills-cowork.png"
-    },
-    {
-      "title": "AI는 어쩌다 놀이가 됐을까, 지브리풍 열풍에서 작업 지시서까지",
-      "link": "https://feelyoworks.wordpress.com/2026/11/05/ai-story-25-ghibli-style-nano-banana-sora/",
-      "date": "2026-11-05",
-      "categories": [
-        "AI이야기",
-        "AI 이미지",
-        "AI 이야기"
-      ],
-      "summary": "AI 이야기 · 25편 2025년 봄, 단체 대화방에 가족사진과 반려동물 사진이 지브리풍 AI 이미지로 바뀌어 올라오던 때가 있었습니다. 업무용 도구로만 여겨지던 AI를 너도나도 열어 보게 만든 것은 보고서가 아니라 그림 한 장이었습니다. 왜 일이 아니라 놀이였을까요. 이 글을 읽으면 지브리풍 AI 이미지가 어떻게 AI를 대중 곁으로 데려왔는지, 그 곁에 어떤 그늘이 따라왔는지, 그리고 AI…",
-      "image": "https://feelyoworks.wordpress.com/wp-content/uploads/2026/11/01-ai-story-ghibli-style-nano-banana-sora.png"
     }
   ]
 }
