@@ -1,7 +1,19 @@
 {
   "source": "https://feelyoworks.wordpress.com/feed/",
-  "updated": "2026-12-10T21:54:31+00:00",
+  "updated": "2026-12-11T13:28:54+00:00",
   "items": [
+    {
+      "title": "Claude Duet(클로드 듀엣)! 드디어 출시!, 일은 어떻게 맡기지?",
+      "link": "https://feelyoworks.wordpress.com/2026/12/11/claude-duet-work-delegation-guide/",
+      "date": "2026-12-11",
+      "categories": [
+        "AI이야기",
+        "AI 개인비서",
+        "AI 비서"
+      ],
+      "summary": "오전 10시 6분, 아직 아무것도 시키지 않은 앱에서 메시지가 왔어요. “이번 주와 다음 주를 보면 강의 준비와 출장이 거의 하루 단위로 맞물려 있어요.” 그 아래에는 제안 카드가 하나 붙어 있었어요. 같은 숙박이 캘린더에 일정 두 개로 들어가 있어서 출장 주간이 겹쳐 보인다는 내용이었어요. 방금 설치한 클로드 듀엣(Claude Duet)이 제 메일과 캘린더, 드라이브를 살펴보고 먼저 꺼낸…",
+      "image": "https://feelyoworks.wordpress.com/wp-content/uploads/2026/12/claude-duet-first-proactive-suggestion.webp"
+    },
     {
       "title": "나노바나나 3, 뭐가 달라졌지?",
       "link": "https://feelyoworks.wordpress.com/2026/12/10/today-ai-nano-banana-3-update-gemini/",
@@ -109,18 +121,6 @@
       ],
       "summary": "AI 이야기 · 29편 출근길에 휴대폰으로 뉴스를 넘기다 이런 제목을 봅니다. “AGI 시대에 오신 것을 환영합니다.” 새 AI가 어려운 시험에서 거의 만점을 받았다는 기사입니다. 그런데 몇 줄 아래 다른 기사에는 같은 AI, 같은 시험의 점수가 62.7%로 나와 있습니다. 둘 중 하나가 틀린 걸까요? 게다가 시험을 주관한 쪽은 “AGI의 증명은 아니다”라고 선을 그었습니다. 둘 다 맞는 숫…",
       "image": "https://feelyoworks.wordpress.com/wp-content/uploads/2026/11/01-ai-story-agi-era-astra.png"
-    },
-    {
-      "title": "AGI가 왔다는 말, 누가 어떤 자로 쟀을까",
-      "link": "https://feelyoworks.wordpress.com/2026/11/11/ai-story-28-agi-definitions/",
-      "date": "2026-11-11",
-      "categories": [
-        "AI이야기",
-        "AGI",
-        "AGI 정의"
-      ],
-      "summary": "AI 이야기 · 28편 점심 자리에서 동료가 휴대폰을 내밉니다. 기사 제목에 AGI라는 말이 큼직하게 박혀 있습니다. “이제 AI가 사람만큼 일한다는 거야?” 대답하려다 말문이 막힙니다. AGI의 정의가 무엇이고 무엇을 기준으로 ‘왔다’고 하는지 선뜻 말하기 어렵기 때문입니다. 이상한 점은 AGI를 만들겠다는 회사들조차 이 말을 서로 다르게 쓴다는 겁니다. 그 차이는 말다툼에서 그치지 않고…",
-      "image": "https://feelyoworks.wordpress.com/wp-content/uploads/2026/11/01-ai-story-agi-definitions.png"
     }
   ]
 }
